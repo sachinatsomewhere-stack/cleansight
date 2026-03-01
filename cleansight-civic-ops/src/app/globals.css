@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0B0B0F;
+  --color-foreground: #ffffff;
+  --color-primary: #D4AF37;
+  --color-success: #10B981;
+  --color-alert: #EF4444;
+  --color-warning: #F97316;
+  --color-glass: rgba(255, 255, 255, 0.05);
+  --color-glassBorder: rgba(212, 175, 55, 0.2);
+
+  --font-inter: "Inter", sans-serif;
+
+  --shadow-glow-gold: 0 0 20px rgba(212, 175, 55, 0.15);
+  --shadow-glow-alert: 0 0 20px rgba(239, 68, 68, 0.4);
+
+  --animate-gradient: gradient 8s linear infinite;
+
+  @keyframes gradient {
+    to {
+      background-position: 200% center;
+    }
+  }
+}
+
+:root {
+  --background: #0B0B0F;
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for Landing Page */
+.gold-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.liquid-gold-text {
+  background: linear-gradient(to right, #F9D423, #FF4E50, #F9D423);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: gradient 8s linear infinite;
+  text-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+}
+
+.gold-glow {
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
+}
+
+.gold-border {
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.hover-glow:hover {
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
